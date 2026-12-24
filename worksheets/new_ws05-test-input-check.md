@@ -69,6 +69,8 @@ ______________________________________________
 
 ---
 
-© 김동균(현 김해수남고등학교 정보교사, 전 대구과학고등학교·대구SW마이스터고등학교 교사) · 수업·연수 목적의 비영리 활용 가능 · 소개 블로그: https://blog.naver.com/nabilera1/100020953719
+김동균(nabilera1@naver.com)  
+웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)  
+블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)
 
 학습 자료: [위키독스 본문](https://github.com/nabilera1/highschool_unit3_programming/blob/main/pages/02-05-test-input-check.md) · PPT: [new_05-test-input-check.pptx](https://github.com/nabilera1/highschool_unit3_programming/raw/main/slides/new_05-test-input-check.pptx)

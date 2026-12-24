@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영단어 구조대(New HangMan Game)</title>
+<meta name="description" content="영단어 구조대 게임을 만들며 배우는 파이썬 프로그래밍 – 고등학교 정보 프로그래밍 단원 8차시 수업·연수 자료">
+<meta property="og:title" content="영단어 구조대(New HangMan Game)">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://nabilera1.github.io/highschool_unit3_programming/assets/site-preview.jpg">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<script>/* 화면이 그려지기 전에 밝은/어두운 화면을 정한다 */
+(function(){var t;try{t=localStorage.getItem('u3-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body data-root="" data-page="home">
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>친구를 구하는 게임을<br>파이썬으로 만듭니다</h1>
+      <p class="lead">산에서 길을 잃은 친구가 영단어 암호로 SOS를 보냈습니다. 글자를 맞힐 때마다 구조대가 친구에게 다가갑니다. 먼저 해 보고, 8차시 동안 직접 만들어 보세요.</p>
+      <div class="btns">
+        <a class="btn" href="site/book.html?p=pages/01-01-play-rules.md">1차시 시작하기</a>
+        <a class="btn ghost" href="site/book.html?p=pages/00-intro.md">책 소개 읽기</a>
+      </div>
+    </div>
+    <div class="game" id="game"></div>
+  </div>
+</section>
+
+<section class="sec wrap" id="lessons">
+  <h2>게임 하나가 8차시 동안 자랍니다</h2>
+  <p class="lead">어두운 상자는 그 차시 코드의 실제 실행 화면이나 구조입니다. 한 글자를 묻는 코드에서 시작해 기록표와 입력 검사까지 갖춘 게임이 됩니다.</p>
+  <ol class="grow">
+    <li>
+      <div class="no">1</div>
+      <div>
+        <p class="stage">문제 발견</p>
+        <h3><a href="site/book.html?p=pages/01-01-play-rules.md">영단어 구조대 플레이하고 규칙 찾기</a></h3>
+        <p class="what">완성된 게임을 해 보며 규칙과 알고리즘을 찾습니다.</p>
+        <p class="key">알고리즘, 입력·자료·처리·출력, 종료 조건</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/01-01-play-rules.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson01_play_rules.md">활동지</a><a class="btn small ghost" href="slides/lesson01_play_rules.pptx" download>PPT</a></div>
+      </div>
+      <pre>암호판: _ _ _ _   배터리: ■■■■■■
+알파벳 한 글자 > <b>e</b>
+암호판: _ e _ _   배터리: ■■■■■■
+알파벳 한 글자 > <b>a</b>
+암호에 없는 글자예요. 신호가 약해집니다.
+암호판: _ e _ _   배터리: ■■■■■□</pre>
+    </li>
+    <li>
+      <div class="no">2</div>
+      <div>
+        <p class="stage">문제 구조화</p>
+        <h3><a href="site/book.html?p=pages/01-02-data-structure.md">규칙을 자료로 정리하기 – 단어장·암호·배터리</a></h3>
+        <p class="what">단어장, 말한 글자, 배터리를 그릇에 담습니다. 아직 한 글자만 물어봅니다.</p>
+        <p class="key">리스트, 인덱스, random.choice, 추적표</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/01-02-data-structure.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson02_data_structure.md">활동지</a><a class="btn small ghost" href="slides/lesson02_data_structure.pptx" download>PPT</a></div>
+      </div>
+      <pre>[SOS] 4글자 암호가 도착했어요. 첫 글자는 h 입니다.
+알파벳 한 글자 > <b>p</b>
+p 는 암호에 있어요!
+말한 글자: ['p']
+배터리: ■■■■■■ (6칸)</pre>
+    </li>
+    <li>
+      <div class="no">3</div>
+      <div>
+        <p class="stage">컴퓨팅 설계</p>
+        <h3><a href="site/book.html?p=pages/01-03-string-list-dict.md">문자열·리스트·딕셔너리로 암호판 만들기</a></h3>
+        <p class="what">뜻이 있는 단어장과 암호판이 생깁니다.</p>
+        <p class="key">for 문, join, 딕셔너리</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/01-03-string-list-dict.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson03_string_list_dict.md">활동지</a><a class="btn small ghost" href="slides/lesson03_string_list_dict.pptx" download>PPT</a></div>
+      </div>
+      <pre>[SOS] 4글자 암호, 뜻 힌트: 희망
+알파벳 한 글자 > <b>e</b>
+암호판: _ _ _ e
+알파벳 한 글자 > <b>h</b>
+암호판: h _ _ e</pre>
+    </li>
+    <li>
+      <div class="no">4</div>
+      <div>
+        <p class="stage">컴퓨팅 설계</p>
+        <h3><a href="site/book.html?p=pages/01-04-function-compare.md">함수로 나누기 – 함수 없는 코드와 함수 코드 비교</a></h3>
+        <p class="what">같은 게임을 하는 일별로 함수 8개로 나눕니다.</p>
+        <p class="key">함수, 매개변수, return, 문제 분해</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/01-04-function-compare.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson04_function_compare.md">활동지</a><a class="btn small ghost" href="slides/lesson04_function_compare.pptx" download>PPT</a></div>
+      </div>
+      <pre>main ─┬─ pick_word
+      ├─ play ─┬─ make_board
+      │        ├─ make_battery
+      │        └─ ask_letter
+      └─ print_records
+            └─ text_width</pre>
+    </li>
+    <li>
+      <div class="no">5</div>
+      <div>
+        <p class="stage">구현</p>
+        <h3><a href="site/book.html?p=pages/02-05-while-play.md">while 문으로 영단어 구조대 게임 완성하기</a></h3>
+        <p class="what">모두 맞히거나 배터리가 0칸이 될 때까지 반복합니다.</p>
+        <p class="key">while, 종료 조건, 값 두 개 돌려주기</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/02-05-while-play.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson05_while_play.md">활동지</a><a class="btn small ghost" href="slides/lesson05_while_play.pptx" download>PPT</a></div>
+      </div>
+      <pre>암호판: h e l _   배터리: ■■■■■□
+알파벳 한 글자 > <b>p</b>
+암호판: h e l p   배터리: ■■■■■□
+구조 성공! 암호 help = 도움
+(True, 1)</pre>
+    </li>
+    <li>
+      <div class="no">6</div>
+      <div>
+        <p class="stage">구현</p>
+        <h3><a href="site/book.html?p=pages/02-06-records-2d-list.md">출동 기록표 – 2차원 리스트와 중첩 for 문</a></h3>
+        <p class="what">여러 번 출동한 결과가 표로 쌓입니다.</p>
+        <p class="key">2차원 리스트, 중첩 for 문</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/02-06-records-2d-list.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson06_records_2d_list.md">활동지</a><a class="btn small ghost" href="slides/lesson06_records_2d_list.pptx" download>PPT</a></div>
+      </div>
+      <pre>출동       | 암호       | 결과       | 틀린 횟수
+1          | help       | 성공       | 1
+2          | safe       | 실패       | 6
+3          | rescue     | 성공       | 2</pre>
+    </li>
+    <li>
+      <div class="no">7</div>
+      <div>
+        <p class="stage">테스트 및 개선</p>
+        <h3><a href="site/book.html?p=pages/03-07-test-input.md">이상한 입력 넣어 보고 고치기 – 테스트와 개선</a></h3>
+        <p class="what">대문자, 두 글자, 한글을 넣어도 공정하게 처리합니다.</p>
+        <p class="key">테스트 케이스, strip, lower, 입력 검사</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/03-07-test-input.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson07_test_input.md">활동지</a><a class="btn small ghost" href="slides/lesson07_test_input.pptx" download>PPT</a></div>
+      </div>
+      <pre>알파벳 한 글자 > <b>' E '</b>
+이미 말한 글자예요.
+알파벳 한 글자 > <b>'ab'</b>
+알파벳 한 글자만 입력하세요.
+알파벳 한 글자 > <b>'가'</b>
+알파벳 한 글자만 입력하세요.</pre>
+    </li>
+    <li>
+      <div class="no">8</div>
+      <div>
+        <p class="stage">공유·확장</p>
+        <h3><a href="site/book.html?p=pages/03-08-share-assessment.md">나만의 영단어 구조대 발표와 형성평가</a></h3>
+        <p class="what">모둠 주제로 확장해 발표하고, 글자 빈도로 전략도 찾습니다.</p>
+        <p class="key">프로젝트, 동료 피드백, 데이터 분석</p>
+        <div class="btns"><a class="btn small" href="site/book.html?p=pages/03-08-share-assessment.md">학습하기</a><a class="btn small ghost" href="site/book.html?p=worksheets/lesson08_share_assessment.md">활동지</a><a class="btn small ghost" href="slides/lesson08_share_assessment.pptx" download>PPT</a></div>
+      </div>
+      <pre>단어 8개 기준, 처음에 말하면 맞힐 확률 (상위 5개)
+e: 8개 단어 (100.0%) ■■■■■■■■
+h: 4개 단어 (50.0%) ■■■■
+r: 4개 단어 (50.0%) ■■■■
+s: 4개 단어 (50.0%) ■■■■
+a: 2개 단어 (25.0%) ■■</pre>
+    </li>
+  </ol>
+</section>
+
+<section class="sec wrap">
+  <h2>선생님을 위한 자료</h2>
+  <ul class="links">
+    <li><a href="site/book.html?p=pages/00-1-structure.md">책의 구성과 수업 모형</a><span>6단계 문제 해결 수업 모형, 고등학교·중학교 운영 방법</span></li>
+    <li><a href="site/book.html?p=teacher/lesson_plan.md">교수·학습 과정안</a><span>8차시 수업 흐름</span></li>
+    <li><a href="site/book.html?p=pages/04-8-lesson-model.md">교육청 수업 모형과 본시 지도안</a><span>수업 모형 문서(HWPX)와의 대응</span></li>
+    <li><a href="site/book.html?p=pages/04-3-teacher-training.md">교사 연수 가이드</a><span>함수 비교 수업 시연, 산출물 공동 채점</span></li>
+    <li><a href="site/book.html?p=pages/04-2-rubric.md">평가 계획과 루브릭</a><span>수행평가와 형성평가 기준</span></li>
+    <li><a href="site/book.html?p=pages/04-7-student-work.md">학생 산출물 예시</a><span>같은 과제의 상·중·하 코드</span></li>
+    <li><a href="site/book.html?p=pages/04-1-answers.md">정답과 해설</a><span>퀴즈, 코딩 테스트, 형성평가</span></li>
+    <li><a href="site/book.html?p=pages/04-4-worksheets.md">학생 활동지 모음</a><span>차시별 활동지와 인쇄용 PDF</span></li>
+    <li><a href="site/book.html?p=pages/04-5-cheatsheet.md">파이썬 핵심 문법 카드</a><span>수업 중에 바로 찾아보는 문법 요약</span></li>
+    <li><a href="site/book.html?p=pages/00-3-download.md">소스코드와 자료 내려받기</a><span>코드, PPT, 활동지 전체 목록</span></li>
+  </ul>
+</section>
+</main>
+<script src="site/common.js"></script>
+<script src="site/game.js"></script>
+</body>
+</html>

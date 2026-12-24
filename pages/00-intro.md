@@ -66,9 +66,9 @@
 
 - 정보교사 김동균 (E-mail : nabilera1@naver.com)
 - 현 김해수남고등학교 정보교사, 전 대구과학고등학교·대구SW마이스터고등학교 교사
-- 수업·연수 목적의 비영리 활용을 환영합니다. 활용할 때는 출처를 밝혀 주세요.
 
-## 교사 블로그 및 활동 사항
+## 저자 연락처
 
-- 소개 블로그: [https://blog.naver.com/nabilera1/](https://blog.naver.com/nabilera1/)
+- 웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)
+- 블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)
 - 수업 자료 저장소: [https://github.com/nabilera1/highschool_unit3_programming](https://github.com/nabilera1/highschool_unit3_programming)

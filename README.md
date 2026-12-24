@@ -1,5 +1,9 @@
 # 영단어 구조대(New HangMan Game)
 
+[![학습 사이트 첫 화면: 암호를 맞혀 친구에게 다가가는 영단어 구조대 게임](https://raw.githubusercontent.com/nabilera1/highschool_unit3_programming/main/assets/site-preview.jpg)](https://nabilera1.github.io/highschool_unit3_programming/)
+
+**[학습 사이트 열기](https://nabilera1.github.io/highschool_unit3_programming/)** | [교재 읽기](https://nabilera1.github.io/highschool_unit3_programming/site/book.html) | [활동지](https://nabilera1.github.io/highschool_unit3_programming/site/book.html?p=pages/04-4-worksheets.md) | [교사 연수](https://nabilera1.github.io/highschool_unit3_programming/site/book.html?p=pages/04-3-teacher-training.md) | [자료실](https://nabilera1.github.io/highschool_unit3_programming/site/book.html?p=pages/00-3-download.md)
+
 **영단어 구조대 게임을 만들며 배우는 파이썬 프로그래밍** — 고등학교 「정보」 '프로그래밍' 단원(중학교 「정보」 프로그래밍 단원에도 활용 가능)을 위한 8차시 수업·연수 자료입니다.
 
 원래 '행맨(Hangman)'은 단어를 못 맞히면 사람 그림이 완성되는 게임입니다. 이 자료에서는 이야기를 바꾸어, **영단어 암호를 맞혀 길을 잃은 친구를 구조하는 '영단어 구조대'** 게임을 단계별로 만들며 리스트·문자열·딕셔너리·함수·반복·조건·2차원 리스트를 배웁니다.
@@ -22,9 +26,9 @@
 
 | 폴더 | 내용 |
 | --- | --- |
+| `index.html`, `site/` | 학습 사이트 (첫 화면 게임, 교재 읽기 화면). `pages/`와 `TOC.md`를 그대로 읽어 보여 줍니다 |
 | `pages/` | 위키독스 페이지 (차시별 학습 자료, 부록) |
 | `source/` | 영단어 구조대 소스코드 (단계별, 주석 포함) |
-| `source/examples/` | 학생 산출물 예시 (과제 A·B × 상·중·하) |
 | `source/examples/` | 학생 산출물 예시 (과제 A·B × 상·중·하) |
 | `source/solutions/` | 코딩 테스트 정답 코드 |
 | `slides/` | 차시별 학습용 PPT |
@@ -34,9 +38,8 @@
 - 위키독스와 연동되는 깃허브 책입니다. 목차는 `TOC.md`에 있습니다.
 - 전체 자료 내려받기: [ZIP](https://github.com/nabilera1/highschool_unit3_programming/archive/refs/heads/main.zip)
 
-## 저자와 저작권
+## 저자 연락처
 
-- 김동균(현 김해수남고등학교 정보교사, 전 대구과학고등학교·대구SW마이스터고등학교 교사)
-- 수업·연수 목적의 비영리 활용을 환영합니다. 
-- 소개 블로그: [https://blog.naver.com/nabilera1/](https://blog.naver.com/nabilera1/)
+- 웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)
+- 블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)
 - E-mail: nabilera1@naver.com
